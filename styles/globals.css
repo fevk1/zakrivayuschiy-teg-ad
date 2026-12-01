@@ -51,3 +51,8 @@ ol {
   clip-path: inset(50%);
   white-space: nowrap;
 }
+
+.sprite {
+  position: absolute;
+  pointer-events: none;
+}
